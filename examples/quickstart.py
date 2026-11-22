@@ -21,7 +21,7 @@ SOURCE = "gh-ad-library-api"
 SIGN_UP = f"https://dataxapi.com/zh/signin/?button={SOURCE}"
 ENDPOINT = "meta.ads.search"
 PARAM = "query"
-PRICE = Decimal("0.002")  # 现价见 https://dataxapi.com/zh/apis/meta/ads/search/
+PRICE = Decimal("0.002")  # 现价见 https://dataxapi.com/zh/apis/meta/ads/search/?ref=gh-ad-library-api
 
 
 def flatten(item: dict, prefix: str = "") -> dict:
