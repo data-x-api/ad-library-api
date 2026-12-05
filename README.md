@@ -2,13 +2,13 @@
 
 **Meta Ad Library API · Google Ads Transparency API · TikTok ad library · LinkedIn ads**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-ad-library-api) 的广告库接口说明和能直接跑的脚本：14 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-ad-library-api) 的广告库接口说明和能直接跑的脚本：21 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-ad-library-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 14 个接口
+## 全部 21 个接口
 
 ### 广告
 
@@ -19,8 +19,10 @@
 | [LinkedIn 广告库搜索](https://dataxapi.com/zh/apis/linkedin/ads/search/?ref=gh-ad-library-api) | 按关键词或公司名搜 LinkedIn 广告库里的广告：广告主、文案、标题、图片和视频素材、落地页、投放起止时间、展示量档位、定向的语言和地区；可限定国家。 | $0.002 一次 | `linkedin.ads.search` |
 | [Meta 广告详情](https://dataxapi.com/zh/apis/meta/ads/get/?ref=gh-ad-library-api) | 按广告库编号或链接取 Meta 广告库里的一条广告：广告主、文案、标题、图片和视频素材、落地页、投放起止时间、投放到哪些平台、是否还在投。 | $0.002 一次 | `meta.ads.get` |
 | [Meta 广告库搜索](https://dataxapi.com/zh/apis/meta/ads/search/?ref=gh-ad-library-api) | 按关键词搜 Meta 广告库（Facebook、Instagram 等）里正在投放的广告：广告主、文案、标题、图片和视频素材、落地页、投放起止时间；可限定国家、只看图片或视频、按展示量或最新排序。一页 30 条。 | $0.002 一次 | `meta.ads.search` |
+| [Meta 广告库历史搜索](https://dataxapi.com/zh/apis/meta/ads/history/search/?ref=gh-ad-library-api) | 按关键词搜 Meta 广告库里的在投和已停投广告。可只查停投、限定展示日期、国家和素材类型，也可匹配精确短语。一页最多 30 条。 | $0.002 一次 | `meta.ads.history.search` |
 | [Meta 广告视频字幕](https://dataxapi.com/zh/apis/meta/ads/transcript/get/?ref=gh-ad-library-api) | 按广告库编号或链接取 Meta 广告库里一条视频广告说的话，全文。 | $0.002 一次 | `meta.ads.transcript.get` |
 | [TikTok 广告库搜索](https://dataxapi.com/zh/apis/tiktok/ads/search/?ref=gh-ad-library-api) | 按关键词或广告主名字搜 TikTok 公开广告库（欧洲地区投放的广告）：广告主、标题、视频和图片素材、首次和最近一次展示的时间、触达人数档位；最新的在前，一页 12 条。这是广告透明度记录，和创意中心的热门广告是两份数据。 | $0.002 一次 | `tiktok.ads.search` |
+| [TikTok 广告库按国家搜索](https://dataxapi.com/zh/apis/tiktok/ads/region/search/?ref=gh-ad-library-api) | 按关键词或广告主名称搜索指定国家的 TikTok 广告库。覆盖欧盟和欧洲经济区各国、英国、巴西和土耳其，返回广告标题、广告主、展示日期和触达人数档位。 | $0.002 一次 | `tiktok.ads.region.search` |
 | [TikTok 广告库广告详情](https://dataxapi.com/zh/apis/tiktok/ads/get/?ref=gh-ad-library-api) | 按编号或链接取 TikTok 公开广告库里的一条广告：广告主、标题、视频和图片素材、落地页、首次和最近一次展示的时间、投放的国家、投放目标。 | $0.002 一次 | `tiktok.ads.get` |
 
 ### 广告主
@@ -30,13 +32,23 @@
 | [Google 广告主的广告](https://dataxapi.com/zh/apis/google/advertisers/ads/list/?ref=gh-ad-library-api) | 按广告主编号取它在 Google 广告透明度中心里的广告：形态（文字、图片、视频）、首次和最近一次展示的时间、广告截图；可限定国家、只看一种形态。一页 40 条；文案和落地页用“Google 广告详情”取。 | $0.002 一次 | `google.advertisers.ads.list` |
 | [Google 广告主搜索](https://dataxapi.com/zh/apis/google/advertisers/search/?ref=gh-ad-library-api) | 按名称在 Google 广告透明度中心找广告主：编号、名称、登记的国家或地区、平台估计的广告数。拿到的编号用来取这个广告主的广告。 | $0.002 一次 | `google.advertisers.search` |
 | [Meta 广告主的广告](https://dataxapi.com/zh/apis/meta/advertisers/ads/list/?ref=gh-ad-library-api) | 按广告主（Facebook 主页）的编号取它在 Meta 广告库里正在投放的广告：文案、标题、图片和视频素材、落地页、投放起止时间；可限定国家、只看图片或视频、按展示量或最新排序。一页 30 条。 | $0.002 一次 | `meta.advertisers.ads.list` |
+| [Meta 广告主历史广告](https://dataxapi.com/zh/apis/meta/advertisers/ads/history/list/?ref=gh-ad-library-api) | 按广告主编号查 Meta 广告库里的在投和已停投广告。可只查停投、限定展示日期、国家和素材类型。一页最多 30 条。 | $0.002 一次 | `meta.advertisers.ads.history.list` |
 | [Meta 广告主搜索](https://dataxapi.com/zh/apis/meta/advertisers/search/?ref=gh-ad-library-api) | 按名称在 Meta 广告库里找广告主（Facebook 主页）：编号、名称、头像、类别、主页点赞数、关联的 Instagram 账号。拿到的编号用来取这个广告主的广告。 | $0.002 一次 | `meta.advertisers.search` |
+
+### domains
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [Google 官网域名广告查询](https://dataxapi.com/zh/apis/google/domains/ads/list/?ref=gh-ad-library-api) | 输入网站域名，查 Google 广告透明度中心里把人带到这个网站的广告。每条写明是谁投的，包括为该网站导流的其他广告主。可限定国家，一页最多 40 条。 | $0.002 一次 | `google.domains.ads.list` |
 
 ### 创意中心
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [TikTok 创意中心热门广告详情](https://dataxapi.com/zh/apis/tiktok/creative_center/ads/get/?ref=gh-ad-library-api) | 按编号取 TikTok 创意中心的一条热门广告（Top Ads）：广告视频、文案、品牌名、落地页、点赞数、评论数、分享数、时长、投放目标、行业代号、投放的国家。 | $0.002 一次 | `tiktok.creative_center.ads.get` |
+| [TikTok 创意中心热门广告逐秒表现](https://dataxapi.com/zh/apis/tiktok/creative_center/ads/metrics/?ref=gh-ad-library-api) | 按编号取 TikTok 创意中心一条热门广告的逐秒表现（素材页上的“互动时间分析”）：视频每一秒的点击率、转化率、点击数、转化数或观众留存（五选一），创意中心标出的高光秒数，以及这条素材在同行业里的百分位。 | $0.002 一次 | `tiktok.creative_center.ads.metrics` |
+| [TikTok 创意中心热门广告素材详情](https://dataxapi.com/zh/apis/tiktok/creative_center/ads/top/get/?ref=gh-ad-library-api) | 按素材编号查 TikTok 创意中心热门广告详情，包括实际投放国家、落地页、预算档、点击率排名、投放目标和互动数。返回创意中心提供的关键词、创意模式标签和配音标记。 | $0.002 一次 | `tiktok.creative_center.ads.top.get` |
+| [TikTok 创意中心按国家查热门广告](https://dataxapi.com/zh/apis/tiktok/creative_center/ads/top/list/?ref=gh-ad-library-api) | 查指定国家或地区的 TikTok 创意中心热门广告，返回视频、文案、点赞数、点击率排名、预算档和投放目标。可按行业、目标和语言筛选。每次返回首屏，最多 20 条。 | $0.002 一次 | `tiktok.creative_center.ads.top.list` |
 | [TikTok 创意中心热门广告搜索](https://dataxapi.com/zh/apis/tiktok/creative_center/ads/search/?ref=gh-ad-library-api) | 按关键词搜 TikTok 创意中心的热门广告（Top Ads）：广告视频、文案、品牌名、点赞数、时长、投放目标；一次看一个国家，可选统计周期，按推荐或点赞数排序。一页 20 条。这是表现好的广告素材展示，不是广告库：没有投放时间。 | $0.002 一次 | `tiktok.creative_center.ads.search` |
 
 ## 真实返回长什么样
@@ -150,4 +162,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 0b76ca019545cd02、价格版本 63；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 f70618362eb41fe9、价格版本 66；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
