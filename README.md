@@ -15,7 +15,7 @@
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [Google 广告详情](https://dataxapi.com/zh/apis/google/ads/get/?ref=gh-ad-library-api) | 按编号或链接取 Google 广告透明度中心里的一条广告：形态、标题、描述、落地页、图片和视频素材、首次和最近一次展示的时间、展示过的国家或地区、总展示量区间（平台公布时）。 | $0.002 一次 | `google.ads.get` |
-| [Google 广告透明度中心视频原片链接](https://dataxapi.com/zh/apis/google/ads/media/get/?ref=gh-ad-library-api) | 按编号或链接查 Google 广告透明度中心里的一条广告，请求带 view=full 时给出能取到的 YouTube 视频编号和观看链接，或静态图和图上识别出的文字。不是每个版本都有 YouTube 视频：透明度中心自己播放的视频没有能给的地址，只有文字的版本只给文字；时长、标题、描述、按钮文字按每个版本能读到的给。 | $0.002 一次 | `google.ads.media.get` |
+| [Google 广告透明度中心视频原片链接](https://dataxapi.com/zh/apis/google/ads/media/get/?ref=gh-ad-library-api) | 按编号或链接查 Google 广告透明度中心里的一条广告，请求带 view=full 时给出能取到的 YouTube 视频编号和观看链接，或静态图和图上识别出的文字。不是每个版本都有 YouTube 视频：透明度中心自己播放的视频，地址长期有效的给出视频文件地址，只对请求方当时有效的临时地址不给；只有文字的版本只给文字；时长、标题、描述、按钮文字按每个版本能读到的给。有的广告一次要 15 秒左右。 | $0.003 一次 | `google.ads.media.get` |
 | [LinkedIn 广告详情](https://dataxapi.com/zh/apis/linkedin/ads/get/?ref=gh-ad-library-api) | 按编号或链接取 LinkedIn 广告库里的一条广告：广告主、文案、标题、图片和视频素材、落地页、投放起止时间、展示量档位、定向的语言和地区。 | $0.002 一次 | `linkedin.ads.get` |
 | [LinkedIn 广告库搜索](https://dataxapi.com/zh/apis/linkedin/ads/search/?ref=gh-ad-library-api) | 按关键词或公司名搜 LinkedIn 广告库里的广告：广告主、文案、标题、图片和视频素材、落地页、投放起止时间、展示量档位、定向的语言和地区；可限定国家。 | $0.002 一次 | `linkedin.ads.search` |
 | [Meta 广告详情](https://dataxapi.com/zh/apis/meta/ads/get/?ref=gh-ad-library-api) | 按广告库编号或链接取 Meta 广告库里的一条广告：广告主、文案、标题、图片和视频素材、落地页、投放起止时间、投放到哪些平台、是否还在投。 | $0.002 一次 | `meta.ads.get` |
@@ -164,4 +164,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 8de67855f8801344、价格版本 77；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 0440afb9812c0ce9、价格版本 82；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
