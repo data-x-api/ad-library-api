@@ -156,12 +156,126 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ## English
 
-Ad library API: Meta Ad Library, Google Ads Transparency Center, TikTok ads and Creative Center, LinkedIn ads, through one key, paid per call.
+This ad library API from DataXAPI searches the Meta Ad Library (Facebook and Instagram ads), the Google Ads Transparency Center, the TikTok Ads Library and Creative Center, and LinkedIn ads, and returns the ads and who runs them as JSON. There are 23 endpoints from $0.002 a call, and you need no advertiser account at any of them. Errors are not charged.
 
-No platform account, cookie or QR login. Paid per call from $0.002; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-ad-library-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-ad-library-api) · MCP: `https://api.dataxapi.com/mcp`.
+[Get a key](https://dataxapi.com/signin/?button=gh-ad-library-api) (free trial of up to 333 calls, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-ad-library-api) · [Prices](https://dataxapi.com/prices.json?ref=gh-ad-library-api)
+
+### All 23 endpoints
+
+#### Ads
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Google ad detail](https://dataxapi.com/apis/google/ads/get/?ref=gh-ad-library-api) | Get one ad of the Google Ads Transparency Center by its ID or link: format, headline, description, landing page, images and videos, when it was first and last shown, the countries or regions it was shown in, and the range of total impressions where the center publishes it. | $0.002 a call | `google.ads.get` |
+| [Google Ads Transparency Center video links](https://dataxapi.com/apis/google/ads/media/get/?ref=gh-ad-library-api) | Get a Google Ads Transparency Center ad's available YouTube IDs and watch links, or its still images and their text. Ask by the ad's ID or link, with view=full. Not every variation has a YouTube video: one the center plays itself comes with its video file's address where that address lasts, and with none where it is good only for the one who asked; one of words alone comes with its words only; length, headline, description and button text come where the variation has them. Some ads take about 15 seconds. | $0.003 a call | `google.ads.media.get` |
+| [LinkedIn ad detail](https://dataxapi.com/apis/linkedin/ads/get/?ref=gh-ad-library-api) | Get one ad of the LinkedIn Ad Library by its ID or link: advertiser, text, headline, images and videos, landing page, first and last day shown, bracket of impressions, the languages and locations targeted. | $0.002 a call | `linkedin.ads.get` |
+| [LinkedIn Ad Library search](https://dataxapi.com/apis/linkedin/ads/search/?ref=gh-ad-library-api) | Search the ads of the LinkedIn Ad Library by keyword or by the company that advertises: advertiser, text, headline, images and videos, landing page, first and last day shown, bracket of impressions, the languages and locations targeted; can be limited to a country. | $0.002 a call | `linkedin.ads.search` |
+| [Meta ad detail](https://dataxapi.com/apis/meta/ads/get/?ref=gh-ad-library-api) | Get one ad of the Meta Ad Library by its library ID or link: advertiser, text, headline, images and videos, landing page, first and last day shown, the platforms it is delivered on, and whether it is still running. | $0.002 a call | `meta.ads.get` |
+| [Meta Ad Library search](https://dataxapi.com/apis/meta/ads/search/?ref=gh-ad-library-api) | Search the ads running now in the Meta Ad Library (Facebook, Instagram and Meta's other apps) by keyword: advertiser, text, headline, images and videos, landing page, first and last day shown; can be limited to a country and to image or video ads, sorted by impressions or newest first. 30 ads a page. | $0.002 a call | `meta.ads.search` |
+| [Meta Ad Library history search](https://dataxapi.com/apis/meta/ads/history/search/?ref=gh-ad-library-api) | Search running and stopped ads in the Meta Ad Library by keyword. Filter by campaign status, dates shown, country and creative type, or match an exact phrase. Up to 30 ads per page. | $0.002 a call | `meta.ads.history.search` |
+| [Meta ad video transcript](https://dataxapi.com/apis/meta/ads/transcript/get/?ref=gh-ad-library-api) | Get what is said in the video of a Meta Ad Library ad by its library ID or link, as one text. | $0.002 a call | `meta.ads.transcript.get` |
+| [TikTok Ads Library search](https://dataxapi.com/apis/tiktok/ads/search/?ref=gh-ad-library-api) | Search TikTok's public Ads Library (ads shown in Europe) by keyword or by the advertiser's name: advertiser, headline, videos and images, when each was first and last shown, and a bracket of people reached; newest first, 12 ads a page. This is the transparency record of ads, a different set from the Creative Center's Top Ads. | $0.002 a call | `tiktok.ads.search` |
+| [TikTok Ads Library search by country](https://dataxapi.com/apis/tiktok/ads/region/search/?ref=gh-ad-library-api) | Search a country's TikTok Ads Library by keyword or advertiser name. Covers the EU, EEA, United Kingdom, Brazil and Turkey, returning ad headlines, advertiser names, dates shown and reach brackets. | $0.002 a call | `tiktok.ads.region.search` |
+| [TikTok Ads Library ad detail](https://dataxapi.com/apis/tiktok/ads/get/?ref=gh-ad-library-api) | Get one ad of TikTok's public Ads Library by its ID or link: advertiser, headline, videos and images, landing page, when it was first and last shown, the countries it was shown in and the campaign's objective. | $0.002 a call | `tiktok.ads.get` |
+
+#### Advertisers
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Google advertiser's ads](https://dataxapi.com/apis/google/advertisers/ads/list/?ref=gh-ad-library-api) | Get an advertiser's ads from the Google Ads Transparency Center, by the advertiser's ID: format (text, image, video), when each was first and last shown, and a picture of it; can be limited to a country and to one format. 40 ads a page; what an ad says and where it leads come from the Google ad capability. | $0.002 a call | `google.advertisers.ads.list` |
+| [Google advertiser search](https://dataxapi.com/apis/google/advertisers/search/?ref=gh-ad-library-api) | Find advertisers in the Google Ads Transparency Center by name: ID, name, the country or region they are registered in, and the center's estimate of how many ads they have. The ID is what the advertiser's ads are asked for by. | $0.002 a call | `google.advertisers.search` |
+| [Meta advertiser's ads](https://dataxapi.com/apis/meta/advertisers/ads/list/?ref=gh-ad-library-api) | Get the ads an advertiser (a Facebook page) is running now in the Meta Ad Library, by the page's ID: text, headline, images and videos, landing page, first and last day shown; can be limited to a country and to image or video ads, sorted by impressions or newest first. 30 ads a page. | $0.002 a call | `meta.advertisers.ads.list` |
+| [Meta advertiser ad history](https://dataxapi.com/apis/meta/advertisers/ads/history/list/?ref=gh-ad-library-api) | Find an advertiser's running and stopped ads in the Meta Ad Library by its page ID. Filter by campaign status, dates shown, country and creative type. Up to 30 ads per page. | $0.002 a call | `meta.advertisers.ads.history.list` |
+| [Meta advertiser search](https://dataxapi.com/apis/meta/advertisers/search/?ref=gh-ad-library-api) | Find advertisers (Facebook pages) in the Meta Ad Library by name: ID, name, picture, category, page likes, the linked Instagram account. The ID is what the advertiser's ads are asked for by. | $0.002 a call | `meta.advertisers.search` |
+
+#### Ads by website
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Google ads by website domain](https://dataxapi.com/apis/google/domains/ads/list/?ref=gh-ad-library-api) | Find ads in the Google Ads Transparency Center that lead to a website domain. Each ad names its advertiser, including affiliates that send traffic to the site. Filter by country and get up to 40 ads per page. | $0.002 a call | `google.domains.ads.list` |
+
+#### TikTok Creative Center
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [TikTok Creative Center Top Ad detail](https://dataxapi.com/apis/tiktok/creative_center/ads/get/?ref=gh-ad-library-api) | Get one Top Ad of TikTok's Creative Center by its ID: the ad's video, caption, brand name, landing page, likes, comments, shares, length, campaign objective, industry code and the countries it ran in. | $0.002 a call | `tiktok.creative_center.ads.get` |
+| [TikTok Creative Center Top Ad second by second](https://dataxapi.com/apis/tiktok/creative_center/ads/metrics/?ref=gh-ad-library-api) | Get one Top Ad of TikTok's Creative Center second by second (its page's "Interactive time analysis"): the click-through rate, conversion rate, clicks, conversions or viewer retention at each second of the video (one of the five), the seconds the Creative Center marks as highlights, and where the material stands in its industry. | $0.002 a call | `tiktok.creative_center.ads.metrics` |
+| [TikTok Creative Center Top Ads material detail](https://dataxapi.com/apis/tiktok/creative_center/ads/top/get/?ref=gh-ad-library-api) | Get TikTok Creative Center Top Ad details by material ID, including where it ran, its landing page, budget tier, click-through rank, campaign objectives and engagement counts. Includes Creative Center's keywords, creative pattern labels and voice-over flag when available. | $0.002 a call | `tiktok.creative_center.ads.top.get` |
+| [TikTok Creative Center Top Ads by country](https://dataxapi.com/apis/tiktok/creative_center/ads/top/list/?ref=gh-ad-library-api) | Get TikTok Creative Center Top Ads for a selected country, including video, caption, likes, click-through rank, budget tier, campaign objective, the landing page and its domain, and the countries each ad ran in. Filter by industry, objective and language. A call takes 10–25 seconds. | $0.07 a call | `tiktok.creative_center.ads.top.list` |
+| [TikTok Top Ads search by keyword and country](https://dataxapi.com/apis/tiktok/creative_center/ads/top/search/?ref=gh-ad-library-api) | Up to 20 TikTok Top Ads a call that ran in one country, by keyword; view=full adds any videos, engagement and markets. | $0.12 a call | `tiktok.creative_center.ads.top.search` |
+| [TikTok Creative Center Top Ads search](https://dataxapi.com/apis/tiktok/creative_center/ads/search/?ref=gh-ad-library-api) | Search the Top Ads of TikTok's Creative Center by keyword: the ad's video, caption, brand name, likes, length and campaign objective; one country at a time, over a chosen period, in the Creative Center's own order or by likes. 20 ads a page. This is a showcase of ads that did well, not an ad library: it has no dates. | $0.002 a call | `tiktok.creative_center.ads.search` |
+
+### Quick start
+
+[Create a key](https://dataxapi.com/signin/?button=gh-ad-library-api), then:
+
+```bash
+export DATAXAPI_API_KEY=dx_...
+curl -G "https://api.dataxapi.com/v1/meta/ads/search" \
+  -H "Authorization: Bearer $DATAXAPI_API_KEY" \
+  --data-urlencode 'query=running shoes'
+```
+
+The same call in Python:
+
+```python
+# pip install dataxapi
+from dataxapi import DataXAPI
+
+dx = DataXAPI()  # reads DATAXAPI_API_KEY
+result = dx.meta.ads.search(query="running shoes")
+print(result["data"])
+```
+
+Every endpoint answers in one shape: a list in `data.items` or one object in `data.item`, the next page in `page.next_cursor`, what the call cost in `meta.billing.amount`. A field the platform does not give is `null` and named in `meta.unavailable`.
+
+### Use it in Claude, Cursor or ChatGPT (MCP)
+
+Claude Code:
+
+```bash
+claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
+```
+
+Cursor, in `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "dataxapi": {
+      "url": "https://api.dataxapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer dx_..."
+      }
+    }
+  }
+}
+```
+
+ChatGPT and Claude on the web or desktop: add a custom connector with the address `https://api.dataxapi.com/mcp` and sign in to DataXAPI when asked. No key to paste.
+
+Then ask in plain words, for example: "Which running shoe ads are live on Meta now? List the advertisers and the claims they make." Your AI can look up endpoints and prices free before it spends anything.
+
+### Questions
+
+**Do I need a Meta, Google, TikTok or LinkedIn account?**
+
+No. One DataXAPI key is all you need. You sign up with an email address or a Google account.
+
+**Am I charged when a call fails?**
+
+No, errors are not charged. `meta.billing.amount` in each answer is what that call cost, in US dollars.
+
+**How do I get the next page?**
+
+Where an answer has a `page.next_cursor`, send it back as `cursor` with the same parameters. Each page is a call of its own.
+
+**How do I get every ad a Facebook page runs?**
+
+Find the advertiser with `meta.advertisers.search`, then pass its ID to `meta.advertisers.ads.list`: 30 ads a page, with copy, images or video, landing page and run dates. The advertiser ID is not the page's own ID.
 
 ## License
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2fc4129fe827083f、价格版本 121；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 903644e396e7436a、价格版本 131；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
