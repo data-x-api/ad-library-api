@@ -121,25 +121,25 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### Meta 广告库 API：按关键词搜广告、查一个 Facebook 主页投的全部广告
 
-1 次调用一页 30 条：meta.ads.search 按关键词搜 Meta 广告库里正在投放的广告，meta.advertisers.ads.list 按广告主编号取一个主页投的广告，各 $0.002 一页，带文案、标题、图片和视频素材、落地页和投放起止时间；主页的广告主编号是 facebook.pages.get 的 ext.ad_library_id。
+1 次调用一页 30 条：meta.ads.search 按关键词搜 Meta 广告库里正在投放的广告，meta.advertisers.ads.list 按广告主编号取一个主页投的广告，各 $0.002 一页，带文案、标题、图片和视频素材、落地页和投放起止时间；主页的广告主编号是 facebook.pages.get 的 ext.ad_library_id。DataXAPI 有Meta 广告库接口，一次 $0.002 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/meta-ad-library-api/?ref=gh-ad-library-api
 
 ### Google 广告透明度中心 API：查一个广告主的广告、文案和投放地区
 
-3 个接口：google.advertisers.search 按名称找广告主编号，google.advertisers.ads.list 取他的广告（一页 40 条，带形态、首次和最近展示时间、截图），google.ads.get 取单条的标题、描述、落地页、展示过的地区和展示量区间，每次 $0.002。
+3 个接口：google.advertisers.search 按名称找广告主编号，google.advertisers.ads.list 取他的广告（一页 40 条，带形态、首次和最近展示时间、截图），google.ads.get 取单条的标题、描述、落地页、展示过的地区和展示量区间，每次 $0.002。DataXAPI 有Google 广告接口，一次 $0.002 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/google-ads-transparency-center-api/?ref=gh-ad-library-api
 
 ### TikTok 广告资料库怎么批量查
 
-50 个词各翻 5 页约 3,000 条广告，$0.5：tiktok.ads.search 一页 12 条、$0.002，tiktok.ads.get 补落地页，tiktok.creative_center.ads.search 看某个国家的热门广告。广告库收的是在欧洲投放的广告；热门广告是另一份数据。
+50 个词各翻 5 页约 3,000 条广告，$0.5：tiktok.ads.search 一页 12 条、$0.002，tiktok.ads.get 补落地页，tiktok.creative_center.ads.search 看某个国家的热门广告。广告库收的是在欧洲投放的广告；热门广告是另一份数据。DataXAPI 有多个TikTok接口，一次 $0.001 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/tiktok-ad-library-bulk-search/?ref=gh-ad-library-api
 
 ### LinkedIn 广告库 API：按关键词或公司名查广告
 
-1 次调用一页约 24 条：linkedin.ads.search 传关键词（query）或公司名（advertiser），可加国家 region，$0.002 一页，每条带广告主、文案、标题、图片和视频素材、落地页、投放起止时间、展示量档位、定向的语言和地区。
+1 次调用一页约 24 条：linkedin.ads.search 传关键词（query）或公司名（advertiser），可加国家 region，$0.002 一页，每条带广告主、文案、标题、图片和视频素材、落地页、投放起止时间、展示量档位、定向的语言和地区。DataXAPI 有十几个LinkedIn接口，一次 $0.0008 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/linkedin-ad-library-api/?ref=gh-ad-library-api
 
@@ -170,4 +170,4 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2ab257e9aaf88344、价格版本 161；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 bcc5f20474afd972、价格版本 169；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>

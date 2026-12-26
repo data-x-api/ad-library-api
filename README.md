@@ -130,25 +130,25 @@ Find the advertiser with `meta.advertisers.search`, then pass its ID to `meta.ad
 
 ### Meta Ad Library API: search ads and get every ad a Facebook page runs
 
-1 call, 30 ads a page: meta.ads.search searches the Meta Ad Library's running ads by keyword and meta.advertisers.ads.list lists one page's ads by advertiser ID, at $0.002 a page each, with copy, headline, image and video creatives, landing page and run dates. A page's advertiser ID is ext.ad_library_id of facebook.pages.get.
+1 call, 30 ads a page: meta.ads.search searches the Meta Ad Library's running ads by keyword and meta.advertisers.ads.list lists one page's ads by advertiser ID, at $0.002 a page each, with copy, headline, image and video creatives, landing page and run dates. A page's advertiser ID is ext.ad_library_id of facebook.pages.get. DataXAPI reads Meta Ad Library with 7 endpoints, from $0.002 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/meta-ad-library-api/?ref=gh-ad-library-api
 
 ### Google Ads Transparency Center API: an advertiser's ads, their copy and where they ran
 
-3 endpoints: google.advertisers.search finds the advertiser ID by name, google.advertisers.ads.list lists their ads (40 a page, with format, first and last shown, screenshot), and google.ads.get gives one ad's headline, description, landing page, regions and impressions range, at $0.002 a call.
+3 endpoints: google.advertisers.search finds the advertiser ID by name, google.advertisers.ads.list lists their ads (40 a page, with format, first and last shown, screenshot), and google.ads.get gives one ad's headline, description, landing page, regions and impressions range, at $0.002 a call. DataXAPI reads Google Ads with 5 endpoints, from $0.002 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/google-ads-transparency-center-api/?ref=gh-ad-library-api
 
 ### How do I search TikTok's Ad Library in bulk?
 
-50 keywords at 5 pages each come to $0.5 for about 3,000 ads: tiktok.ads.search gives 12 ads a page at $0.002, tiktok.ads.get adds an ad's landing page, and tiktok.creative_center.ads.search shows a country's Top Ads. The library covers ads shown in Europe; Top Ads is a separate set.
+50 keywords at 5 pages each come to $0.5 for about 3,000 ads: tiktok.ads.search gives 12 ads a page at $0.002, tiktok.ads.get adds an ad's landing page, and tiktok.creative_center.ads.search shows a country's Top Ads. The library covers ads shown in Europe; Top Ads is a separate set. DataXAPI reads TikTok with 30+ endpoints, from $0.001 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/tiktok-ad-library-bulk-search/?ref=gh-ad-library-api
 
 ### LinkedIn Ad Library API: search a company's ads by keyword or name
 
-1 call, about 24 ads a page: linkedin.ads.search with a keyword (query) or a company name (advertiser), and region if wanted, at $0.002 a page, each ad with advertiser, copy, headline, image and video creatives, landing page, run dates, impressions band and the language and location it targets.
+1 call, about 24 ads a page: linkedin.ads.search with a keyword (query) or a company name (advertiser), and region if wanted, at $0.002 a page, each ad with advertiser, copy, headline, image and video creatives, landing page, run dates, impressions band and the language and location it targets. DataXAPI reads LinkedIn with 10+ endpoints, from $0.0008 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/linkedin-ad-library-api/?ref=gh-ad-library-api
 
@@ -171,4 +171,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 2ab257e9aaf88344, price book 161; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-ad-library-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog bcc5f20474afd972, price book 169; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-ad-library-api) has the current ones.</sub>
