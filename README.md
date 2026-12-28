@@ -178,6 +178,7 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 - [social-media-export](https://github.com/data-x-api/social-media-export): export posts and comments from 15 platforms by keyword to CSV and JSON
 - [social-media-monitor](https://github.com/data-x-api/social-media-monitor): watch accounts and keywords every day, reports to Slack or Discord
+- [competitor-ads-finder](https://github.com/data-x-api/competitor-ads-finder): a competitor's ads from Meta, Google, TikTok and LinkedIn in one CSV
 - Other platforms: [Douyin](https://github.com/data-x-api/douyin-api), [Xiaohongshu (RedNote)](https://github.com/data-x-api/xiaohongshu-api), [WeChat](https://github.com/data-x-api/wechat-api), [WeChat Channels](https://github.com/data-x-api/wechat-channels-api), [Weibo](https://github.com/data-x-api/weibo-api), [Bilibili](https://github.com/data-x-api/bilibili-api), [Zhihu](https://github.com/data-x-api/zhihu-api), [Kuaishou](https://github.com/data-x-api/kuaishou-api), [AI answers](https://github.com/data-x-api/ai-answers-api), [E-commerce](https://github.com/data-x-api/ecommerce-data-api), [TikTok](https://github.com/data-x-api/tiktok-api), [X (Twitter)](https://github.com/data-x-api/x-twitter-api), [YouTube](https://github.com/data-x-api/youtube-api), [Reddit](https://github.com/data-x-api/reddit-api), [Instagram](https://github.com/data-x-api/instagram-api)
 - [Guides and every endpoint's page](https://github.com/data-x-api/dataxapi)
 
@@ -185,4 +186,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 9194569bbaff070c, price book 191; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-ad-library-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog 1de0c4eb5998179e, price book 192; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-ad-library-api) has the current ones.</sub>
