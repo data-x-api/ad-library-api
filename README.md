@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 This ad library API from DataXAPI searches the Meta Ad Library (Facebook and Instagram ads), the Google Ads Transparency Center, the TikTok Ads Library and Creative Center, and LinkedIn ads, and returns the ads and who runs them as JSON. There are 23 endpoints from $0.002 a call, and you need no advertiser account at any of them. Errors are not charged.
 
-[Get a key](https://dataxapi.com/signin/?button=gh-ad-library-api) ($0.10 of free trial credit, up to 50 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-ad-library-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-ad-library-api) · [Use it from an AI (MCP)](#use-it-in-claude-cursor-or-chatgpt-mcp)
+[Get a key](https://dataxapi.com/signin/?button=gh-ad-library-api) ($0.10 of free trial credit, up to 50 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-ad-library-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-ad-library-api) · [Connect your AI in one command](#let-your-ai-use-it-one-command)
 
 ## What you can do
 
@@ -17,6 +17,20 @@ This ad library API from DataXAPI searches the Meta Ad Library (Facebook and Ins
 | Search the TikTok Ads Library | [`tiktok.ads.search`](https://dataxapi.com/apis/tiktok/ads/search/?ref=gh-ad-library-api) | $0.002 a call |  |
 | Top ads in TikTok Creative Center | [`tiktok.creative_center.ads.top.list`](https://dataxapi.com/apis/tiktok/creative_center/ads/top/list/?ref=gh-ad-library-api) | $0.07 a call |  |
 | Search LinkedIn ads | [`linkedin.ads.search`](https://dataxapi.com/apis/linkedin/ads/search/?ref=gh-ad-library-api) | $0.002 a call |  |
+
+## Let your AI use it: one command
+
+Works for Claude Code, Codex, Cursor and WorkBuddy. [Sign up](https://dataxapi.com/signin/?button=gh-ad-library-api) (free trial, no card), install Node.js 20 or later, open the client once and quit it, then run:
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+Check the code in your browser and approve. There is no key to copy. It backs up your config and adds only the DataXAPI entry; add `--undo` to remove it. Open the client again and ask:
+
+> Which running shoe ads are live on Meta now? List the advertisers and the claims they make.
+
+Looking up endpoints and prices is free, so you can have it quote first. For other clients, see [manual setup](#use-it-in-claude-cursor-or-chatgpt-mcp).
 
 ## Quick start
 
@@ -93,7 +107,7 @@ Every endpoint answers in one shape: a list in `data.items` or one object in `da
 
 ## Use it in Claude, Cursor or ChatGPT (MCP)
 
-Claude Code:
+The one-command way is [above](#let-your-ai-use-it-one-command). To set it up by hand, get a key first. Claude Code:
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
@@ -171,4 +185,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 1c94505808e40aac, price book 190; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-ad-library-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog 9194569bbaff070c, price book 191; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-ad-library-api) has the current ones.</sub>

@@ -4,7 +4,7 @@
 
 用代码或 AI 查竞品正在投什么广告：按关键词搜 Meta 广告库，取一个 Facebook 主页或 Google 广告主的全部广告，搜 TikTok 广告库、Creative Center 和 LinkedIn 广告。23 个接口，一把 [DataXAPI](https://dataxapi.com/zh/?ref=gh-ad-library-api) Key 都能调，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
-[免费拿 Key：注册送 $0.10 试用，在这里最多 50 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-ad-library-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) · [接进 AI（MCP）](#接进-aimcp)。最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
+[免费拿 Key：注册送 $0.10 试用，在这里最多 50 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-ad-library-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) · [一条命令接进 AI](#让-ai-直接用一条命令接好)。最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
 ## 能用来做什么
 
@@ -17,6 +17,20 @@
 | 搜 TikTok 广告库 | [`tiktok.ads.search`](https://dataxapi.com/zh/apis/tiktok/ads/search/?ref=gh-ad-library-api) | $0.002 一次 |  |
 | 看 TikTok 热门广告素材 | [`tiktok.creative_center.ads.top.list`](https://dataxapi.com/zh/apis/tiktok/creative_center/ads/top/list/?ref=gh-ad-library-api) | $0.07 一次 |  |
 | 搜 LinkedIn 广告 | [`linkedin.ads.search`](https://dataxapi.com/zh/apis/linkedin/ads/search/?ref=gh-ad-library-api) | $0.002 一次 |  |
+
+## 让 AI 直接用：一条命令接好
+
+WorkBuddy、Claude Code、Codex、Cursor 都能这样接。[先注册](https://dataxapi.com/zh/signin/?button=gh-ad-library-api)（免费试用，不用绑卡），电脑装好 Node.js 20 以上，把要接的客户端打开过一次再退出，然后在终端运行：
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+核对浏览器里的验证码，点同意就接好了，不用复制 Key。它先备份原来的配置，只加 DataXAPI 这一项；想撤销，末尾加 `--undo`。重开客户端，直接说：
+
+> 看看现在 Meta 上有哪些跑鞋广告在投，列出广告主和他们的卖点
+
+查接口和价格免费，可以让它先报价再取。别的客户端看[手动配置](#接进-aimcp)。
 
 ## 快速开始
 
@@ -94,7 +108,7 @@ print(result["meta"]["billing"]["amount"])
 
 ## 接进 AI（MCP）
 
-Claude Code：
+一条命令接好的办法在[上面](#让-ai-直接用一条命令接好)。要自己配，先拿 Key。Claude Code：
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
@@ -170,4 +184,4 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 1c94505808e40aac、价格版本 190；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 9194569bbaff070c、价格版本 191；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-ad-library-api) 为准。</sub>
